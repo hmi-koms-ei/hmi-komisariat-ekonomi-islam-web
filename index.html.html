@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HMI KOMISARIAT EKONOMI ISLAM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#050605; /* black */
+      --panel:#07120b; /* very dark green-black */
+      --accent:#17b98a; /* green */
+      --accent-2:#0fb07a;
+      --muted:#9aa6a0;
+      --glass: rgba(255,255,255,0.03);
+      --radius:14px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background: linear-gradient(180deg,var(--bg) 0%, #07110a 60%);
+      color:#e6f7f0;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    a{color:var(--accent); text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+
+    /* NAV */
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{width:56px;height:56px;object-fit:contain;border-radius:10px;background:var(--glass);padding:6px}
+    .brand h1{font-size:18px;margin:0;font-weight:700}
+    nav ul{display:flex;gap:18px;align-items:center;margin:0;padding:0;list-style:none}
+    .btn{background:linear-gradient(90deg,var(--accent),var(--accent-2));padding:10px 16px;border-radius:10px;color:#042a21;font-weight:700}
+
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center;padding:56px 0}
+    .hero .eyebrow{color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:1px}
+    .hero h2{font-size:38px;margin:12px 0 16px}
+    .hero p{color:var(--muted);margin:0 0 22px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:var(--radius);box-shadow:0 6px 30px rgba(2,6,4,0.6)}
+
+    /* FEATURES */
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+    .feature{padding:18px;border-radius:12px;background:rgba(255,255,255,0.01);min-height:130px}
+    .feature h3{margin:8px 0 6px}
+    .feature p{color:var(--muted);margin:0}
+
+    /* ABOUT / DETAILS */
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:48px 0}
+    .list{display:flex;flex-direction:column;gap:12px}
+    .list .item{display:flex;gap:12px;align-items:flex-start}
+    .dot{width:12px;height:12px;background:var(--accent);border-radius:4px;margin-top:6px}
+
+    /* CONTACT */
+    .contact{padding:28px;border-radius:12px;background:linear-gradient(180deg, rgba(23,185,138,0.06), rgba(15,176,122,0.03));}
+    .contact input, .contact textarea{width:100%;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;margin-top:10px}
+    .muted{color:var(--muted)}
+
+    footer{padding:28px 0;color:var(--muted);font-size:13px}
+
+    /* Responsiveness */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .features{grid-template-columns:repeat(2,1fr)}
+      .about{grid-template-columns:1fr}
+      .brand img{width:48px;height:48px}
+    }
+    @media (max-width:480px){
+      .features{grid-template-columns:1fr}
+      .container{padding:18px}
+      .hero h2{font-size:26px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- NAV -->
+    <header class="nav">
+      <div class="brand">
+        <!-- Ganti file logo di assets/logo.png atau ubah atribut src di bawah -->
+        <img src="LOGO KOMSKU.jpg" alt="Logo - Ganti dengan logo Anda">
+        <div>
+          <h1 id="site-name">HmI Komisariat Ekonomi Islam</h1>
+          <div class="muted" id="site-tag">YAKIN USAHA SAMPAI</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li class="muted">Beranda</li>
+          <li class="muted">Fitur</li>
+          <li class="muted">Tentang</li>
+          <li><a class="btn" href="#contact">Hubungi</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <div class="eyebrow">HIMPUNANKU ADALAH RUMAHKU</div>
+        <h2 id="hero-title">KOMISARIAT EKONOMI ISLAM</h2>
+        <p id="hero-desc">Himpunan Mahasiswa Islam (HMI) Komisariat Ekonomi Islam Cabang Padangsidimpuan–Tapanuli Selatan merupakan organisasi kemahasiswaan yang berlandaskan nilai-nilai keislaman dan keilmuan. Komisariat ini berperan sebagai wadah pengembangan potensi intelektual, spiritual, dan sosial mahasiswa ekonomi Islam. Melalui kegiatan kaderisasi, pelatihan, dan pengabdian masyarakat, HMI berkomitmen membentuk insan akademis yang berkarakter, berdaya saing, serta berkontribusi aktif bagi kemajuan umat dan bangsa.</p>
+        <div style="display:flex;gap:12px;margin-top:18px">
+          <a class="btn" href="#features">Lihat Fitur</a>
+          <a class="muted" href="#about">Pelajari Lebih</a>
+        </div>
+
+        <!-- Feature quick list -->
+        <div class="card" style="margin-top:26px">
+          <strong>Ringkasan Fitur</strong>
+          <div class="features" style="margin-top:12px">
+            <div class="feature">
+              <h3 id="f1-title">Fitur 1: SEJARAH KOMS EI</h3>
+              <p id="f1-desc">Sejarah Awal Berdirinya HmI Komisariat Ekonomi Islam.</p>
+            </div>
+            <div class="feature">
+              <h3 id="f2-title">Fitur 2: HISTORY KEPENGURUSAN</h3>
+              <p id="f2-desc">Sejarah Struktural HmI Komisariat Ekonomi Islam.</p>
+            </div>
+            <div class="feature">
+              <h3 id="f3-title">Fitur 3: DATABASE KOMS EI</h3>
+              <p id="f3-desc">Data Lengkap Kader-Kader HmI Komisariat Ekonomi Islam.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card/right column for image or logo preview -->
+      <aside>
+        <div class="card" style="display:flex;flex-direction:column;align-items:center;gap:12px">
+          <img src="assets/preview.png" alt="Preview image - ganti" style="width:100%;border-radius:10px;object-fit:cover;max-height:240px">
+          <div style="text-align:center">
+            <strong id="right-title">HmI KOMS EI</strong>
+            <div class="muted" id="right-desc">Logika tanpa Logistik sama dengan Mati Sia-sia</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ABOUT / FEATURES DETAIL -->
+    <section id="about" class="about">
+      <div>
+        <h3>Kenapa Memilih Kami?</h3>
+        <p class="muted">Jadilah salah satu bagian dari kami karena untuk sebuah hasil harus melewati Terbentur-Terbentur-Terbentur kemudian Terbentuk.</p>
+
+        <div class="list" style="margin-top:16px">
+          <div class="item">
+            <div class="dot"></div>
+            <div>
+              <strong id="a1-title">Fitur Sejarah</strong>
+              <div class="muted" id="a1-desc">Mengenang Tanggal-Peristiwa-Momen dari Pengurus Komisariat.</div>
+            </div>
+          </div>
+          <div class="item">
+            <div class="dot"></div>
+            <div>
+              <strong id="a2-title">Fitur Kepengurusan</strong>
+              <div class="muted" id="a2-desc">Mengenal Para Pejuang Ikhlas Beramal yang Berperan Penuh Menahkodai Komisariat Ekonomi Islam</div>
+            </div>
+          </div>
+          <div class="item">
+            <div class="dot"></div>
+            <div>
+              <strong id="a3-title">Fitur Database</strong>
+              <div class="muted" id="a3-desc">Mengenal Lengkap Kader Kader Hebat Komisariat Ekonomi Islam.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h3 id="features">Daftar Fitur Lengkap</h3>
+        <p class="muted">Masukkan daftar fitur lengkap di sini. Contoh: Autentikasi, Dashboard, Export data, Integrasi pembayaran, Notifikasi, Multi-bahasa, dsb.</p>
+        <div style="margin-top:12px" class="card">
+          <ul id="features-list">
+            <li><strong>Autentikasi & Keamanan:</strong> Login, Role-based access</li>
+            <li><strong>Dashboard Analitik:</strong> Grafik & laporan</li>
+            <li><strong>Integrasi API:</strong> Konektivitas ke layanan lain</li>
+            <li><strong>Customisasi:</strong> Tema, logo, dan teks mudah diubah</li>
+            <li><strong>Dukungan:</strong> Dokumentasi & kontak</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" style="padding-top:18px">
+      <div class="card contact">
+        <h3>Hubungi Kami</h3>
+        <p class="muted">Isi form di bawah atau ganti dengan kontak langsung (telepon / email).</p>
+        <form>
+          <input type="text" placeholder="Nama Anda" />
+          <input type="email" placeholder="Email" />
+          <textarea rows="4" placeholder="Pesan"></textarea>
+          <div style="display:flex;justify-content:flex-end;margin-top:12px">
+            <button class="btn" type="button">Kirim</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>&copy; <span id="year"></span> <strong id="footer-name">HmI Komisariat Ekonomi Islam</strong>. Hak cipta dilindungi.</div>
+        <div class="muted">email&middot; hmikomisariatekonomiislam@gmail.com &middot; +62 895 3012 8408</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Simple script untuk mengganti tahun otomatis dan contoh cara mengganti teks via JS
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Contoh: Anda bisa ubah teks ini langsung di HTML atau melalui JS berikut
+    // document.getElementById('site-name').textContent = 'Nama Bisnis Baru';
+
+    // Petunjuk singkat:
+    // - Ganti logo: letakkan file logo di folder "assets" lalu ubah src pada <img src="assets/logo.png"> jika perlu.
+    // - Ganti preview image: assets/preview.png
+    // - Ubah teks judul/deskripsi/fitur dengan mengedit elemen-elemen yang punya id di atas.
+    // - Untuk men-deploy: buka index.html di browser atau gunakan extension Live Server di VS Code.
+  </script>
+</body>
+</html>
